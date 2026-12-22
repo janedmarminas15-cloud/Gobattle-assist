@@ -1,0 +1,19 @@
+
+{
+  "manifest_version": 3,
+  "name": "GoBattle Assistant",
+  "version": "1.0",
+  "description": "GoBattle.io progress tracker",
+  "permissions": [],
+  "host_permissions": [
+    "https://gobattle.io/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gobattle.io/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
